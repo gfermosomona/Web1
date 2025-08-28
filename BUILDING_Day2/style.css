@@ -1,0 +1,35 @@
+h1 {color:rebeccapurple; font-size:42px;}
+h2 {color:#ffffff}
+p {color: dimgrey}
+
+
+body {background-color: black;}
+.div1 {
+    background-color: darkgrey;
+    width: 50%; /*this is responsive to browswer*/
+    height: 90px;
+    margin: 10px;
+    padding: 10px;
+    border: 2px solid green;
+    border-radius: 5px
+
+
+    
+    
+
+}
+
+.div2{
+    background-color: darkgray;
+    width: 25%;
+    height: 90px;
+    margin: 10px;
+    padding: 10px;
+       border: 5px solid green;
+        border-radius: 5px
+            
+    
+    
+    
+
+}
